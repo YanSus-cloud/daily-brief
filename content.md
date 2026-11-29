@@ -12,7 +12,10 @@
 - [中共中央发出通知 部署党的二十一大代表选举工作](https://www.gov.cn/202611/content_7085529.htm)
 
 ## 政策解读 · 产经观察
-- 抓取失败：URLError: <urlopen error [Errno 104] Connection reset by peer>
+- [重庆金凤城市中心一期迎新进展 三标段主体结构全面封顶](http://www.eeo.com.cn/2026/1129/1107136.shtml)
+  建设现场。受访单位...
+- [伊朗被曝使用“星链”协助对美军发动袭击](http://www.eeo.com.cn/2026/1129/1107073.shtml)
+  据新华社报道，美国《华盛顿邮报》28日援引多名美国太空探索技术公司内部人士的话报道称，伊朗曾于3月初使用“星链”卫星通信系统辅助其对美军的军事打击。报道称，太空探索技术公司首席执行官埃隆·马斯克于3月…
 
 ## 能源行业 · 天然气与油气
 - [International Gas Union Calls for Clarity on the Role of Market Instruments for …](https://www.naturalgasworld.com/international-gas-union-calls-for-clarity-on-the-role-of-market-instruments-for-renewable-gases-119117)
@@ -32,20 +35,21 @@
   Another edition of our BESS Industry Buzz, rounding up some of the hot takes, analysis and gossip fr…
 
 ## 科技创新 · 创投动态
-- [鸿鹄未来能源联合创始人&CEO江澎：AI Infra的Infra——以仿星器，为 AI 与人类供给终局能源 | 36氪 2026WISE商业之王大会](https://36kr.com/p/4089044870003074?f=rss)
-  2026年的商业世界，正从「判断趋势」转向「回答问题」。11月26日至28日，36氪以「请以我的名字呼唤我」为主题，在北京亦庄举办WISE2026商业之王大会——第十四年，我们首次将会期拉长至三天，试…
-- [水面智能驾驶公司获数千万融资，加速近海无人作业平台落地｜硬氪首发](https://36kr.com/p/4081887385817988?f=rss)
-  作者｜黄楠 编辑｜袁斯来 硬氪获悉，水面智能驾驶公司「仓潮科技」近日完成数千万元天使++轮融资，由兴业证券旗下兴证资本、上市公司高华科技联合投资，这是公司2026年完成的第三轮融资。资金将重点投向近海…
-- [9点1氪丨DeepSeek或将推出付费模式；广电正式禁播电视开机广告；李斌：“速成车”是对国产车的污名化](https://36kr.com/p/4088718976268932?f=rss)
-  今日热点导览 晒与LVMH老板合影引发“谈收购”猜测，山下有松创始人回应 丰田汽车全球销量连续第九个月下滑，中国市场跌势加剧 爱马仕部分二手包价格暴跌 韩国高考作弊查处量激增，涉智能设备案件增至去年3…
+- [52款产品入选，WISE2026年度「焦点」产品重磅发布](https://36kr.com/p/4089391855991424?f=rss)
+  【广汽领程T9体验测评】 &amp;amp;nbsp; 【BMC瑞迈特E6系列睡眠呼吸机体验测评】 &amp;amp;nbsp; 本文来自微信公众号“36氪”，36氪经授权发布。
+- [融资数千万元，律动造物想让材料AI从实验室走进工厂](https://36kr.com/p/4089197345421957?f=rss)
+  &nbsp; 律动造物创始人谢童 文｜赵芮 编辑｜张雨忻 近年来，AI正在从帮科学家查找资料、处理数据，走向直接参与科研，甚至尝试自主设计和执行实验。这一方向也被称为AI for Science（AI…
+- [融资数百万美金，未来序列想让人人拥有自己的AI互动游戏](https://36kr.com/p/4089194455513731?f=rss)
+  文｜赵芮 编辑｜张雨忻 9月，抖音游戏平台上一款关于“大女主逆袭”的互动影游《遥知春雪》，在两周内吸引了120多万名玩家体验。 游戏出自一名刚毕业的女生。她没有游戏开发背景，平时喜欢写小说。借助未来序…
 
 ## 科技创新 · AI 前沿
-- 抓取失败：URLError: <urlopen error timed out>
+- [“AI股神”167页内部信曝光：A社之外，皆为输家](https://www.qbitai.com/2026/11/513695.html)
+- [机器人也有“三折叠”了！明年量产进家庭](https://www.qbitai.com/2026/11/513654.html)
 
 ## 科技创新 · 技术资讯
-- [Kimi 向科学家提供最高 2 万美元 API 免费额度](https://www.solidot.org/story?sid=86015)
-  Kimi 大模型开发商月之暗面宣布了 Kimi for Science 项目，欢迎自然科学、工程学及相关交叉学科领域的研究人员加入。月之暗面表示，“科学始终源于人类的好奇心、严谨的探索精神，以及对未知…
-- [Take-Two 无法阻止用户利用 AI 将 GTA 6 移植到 PC 上](https://www.solidot.org/story?sid=86014)
-  GTA 6 开发商 Rockstar 的母公司 Take-Two 与微软和索尼签署了独占协议，这款备受瞩目的大作目前只有主机版本，PC 版本发布时间未知。但在 AI 工具的帮助下 PC 玩家正以惊人的…
+- [图书作者指控英伟达做种盗版电子书](https://www.solidot.org/story?sid=86020)
+  图书作者指控英伟达在从影子图书馆如 Anna's Archive 和 LibGen 下载盗版电子书后，通过 BitTorrent 协议进行了做种，做种意味着英伟达与第三方共享并传播了盗版电子书。图书作…
+- [前沿 AI 实验室可能找到了 RSA 的弱点](https://www.solidot.org/story?sid=86019)
+  多位计算机科学家称，前沿 AI 实验室如 OpenAI 和 Anthropic 可能发现了能破坏互联网通信安全的算法。德州奥斯丁的计算机科学家 Scott Aaronson 称他从多个可信来源确认 A…
 
 > 以上内容自动抓取自公开信息源，仅供参考，具体以官方发布为准。
