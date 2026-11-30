@@ -12,10 +12,7 @@
 - [中共中央发出通知 部署党的二十一大代表选举工作](https://www.gov.cn/202611/content_7085529.htm)
 
 ## 政策解读 · 产经观察
-- [重庆金凤城市中心一期迎新进展 三标段主体结构全面封顶](http://www.eeo.com.cn/2026/1129/1107136.shtml)
-  建设现场。受访单位...
-- [伊朗被曝使用“星链”协助对美军发动袭击](http://www.eeo.com.cn/2026/1129/1107073.shtml)
-  据新华社报道，美国《华盛顿邮报》28日援引多名美国太空探索技术公司内部人士的话报道称，伊朗曾于3月初使用“星链”卫星通信系统辅助其对美军的军事打击。报道称，太空探索技术公司首席执行官埃隆·马斯克于3月…
+- 抓取失败：URLError: <urlopen error [Errno 104] Connection reset by peer>
 
 ## 能源行业 · 天然气与油气
 - [International Gas Union Calls for Clarity on the Role of Market Instruments for …](https://www.naturalgasworld.com/international-gas-union-calls-for-clarity-on-the-role-of-market-instruments-for-renewable-gases-119117)
@@ -35,21 +32,23 @@
   Another edition of our BESS Industry Buzz, rounding up some of the hot takes, analysis and gossip fr…
 
 ## 科技创新 · 创投动态
-- [52款产品入选，WISE2026年度「焦点」产品重磅发布](https://36kr.com/p/4089391855991424?f=rss)
-  【广汽领程T9体验测评】 &amp;amp;nbsp; 【BMC瑞迈特E6系列睡眠呼吸机体验测评】 &amp;amp;nbsp; 本文来自微信公众号“36氪”，36氪经授权发布。
-- [融资数千万元，律动造物想让材料AI从实验室走进工厂](https://36kr.com/p/4089197345421957?f=rss)
-  &nbsp; 律动造物创始人谢童 文｜赵芮 编辑｜张雨忻 近年来，AI正在从帮科学家查找资料、处理数据，走向直接参与科研，甚至尝试自主设计和执行实验。这一方向也被称为AI for Science（AI…
-- [融资数百万美金，未来序列想让人人拥有自己的AI互动游戏](https://36kr.com/p/4089194455513731?f=rss)
-  文｜赵芮 编辑｜张雨忻 9月，抖音游戏平台上一款关于“大女主逆袭”的互动影游《遥知春雪》，在两周内吸引了120多万名玩家体验。 游戏出自一名刚毕业的女生。她没有游戏开发背景，平时喜欢写小说。借助未来序…
+- [单年下线破百万台，图达通构筑物理AI“感知基座”](https://36kr.com/p/4091974287850114?f=rss)
+  11月30日，图像级激光雷达解决方案提供商图达通（Seyond）宣布，今年以来公司激光雷达产品下线量已突破100万台，创下成立以来首次单年破百万台的纪录。 与生产端的突破相呼应，图达通今年的出货表现同…
+- [《杀戮尖塔》制作人：与中国玩家的沟通，我们做得还不好](https://36kr.com/p/4091936706787977?f=rss)
+  文丨二几 《杀戮尖塔》是独立游戏领域的现象级作品，也是很多玩家接触独立游戏的起点。 但自从《杀戮尖塔2》发布抢先体验（EA）版本以来，游戏的口碑经历了几番起伏。差评主要集中在游戏平衡性上，例如3月Be…
+- [一座AI之城的真实进度条](https://36kr.com/p/4091917985036676?f=rss)
+  距离2026世界机器人大会（WRC）和人形机器人运动会落幕，已经过去一段时间。赛事的热度退去，反而更适合冷静观察：那些赛道上的奔跑、展台上的演示，究竟给北京亦庄留下了什么？ 如果把视角拉高一点，会发现…
 
 ## 科技创新 · AI 前沿
-- [“AI股神”167页内部信曝光：A社之外，皆为输家](https://www.qbitai.com/2026/11/513695.html)
-- [机器人也有“三折叠”了！明年量产进家庭](https://www.qbitai.com/2026/11/513654.html)
+- [中国电信天翼云与无问芯穹合资公司揭牌，以国产推理引擎夯实国产AI算力底座](https://www.qbitai.com/2026/11/513872.html)
+  加速布局国产化推理服务新赛道
+- [物理智能进入Scaling时间！物原科技发布物理世界模拟器TensorOrbit，10秒生成AI自主进化训练场](https://www.qbitai.com/2026/11/513865.html)
+  无须传统仿真器或真机，练好后直接部署
 
 ## 科技创新 · 技术资讯
-- [图书作者指控英伟达做种盗版电子书](https://www.solidot.org/story?sid=86020)
-  图书作者指控英伟达在从影子图书馆如 Anna's Archive 和 LibGen 下载盗版电子书后，通过 BitTorrent 协议进行了做种，做种意味着英伟达与第三方共享并传播了盗版电子书。图书作…
-- [前沿 AI 实验室可能找到了 RSA 的弱点](https://www.solidot.org/story?sid=86019)
-  多位计算机科学家称，前沿 AI 实验室如 OpenAI 和 Anthropic 可能发现了能破坏互联网通信安全的算法。德州奥斯丁的计算机科学家 Scott Aaronson 称他从多个可信来源确认 A…
+- [全世界 20 年内净减少 1.77 亿公顷天然林](https://www.solidot.org/story?sid=86026)
+  天然林具有难以替代的生态价值，但目前正面临严重损失。武汉大学的研究人员在《nature communications》上发表了一项研究，基于卫星遥感数据估算出 2001-2020 年间全球天然林净损失…
+- [B 站网友发现技嘉应用导致游戏性能下降，技嘉已解雇开发团队](https://www.solidot.org/story?sid=86025)
+  B 站网友团队发现技嘉控制中心应用（Gigabyte Control Center 或 GCC）会导致技嘉英伟达显卡的游戏性能下降。网友团队发现卡顿问题与 GCC 软件实现的 RGB 灯效同步发生。问…
 
 > 以上内容自动抓取自公开信息源，仅供参考，具体以官方发布为准。
