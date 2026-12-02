@@ -7,13 +7,13 @@
 - [关于印发《“十五五”新型储能实施方案》的通知](https://www.nea.gov.cn/20261113/bb7e8be257fb43048ca17184be6cb27f/c.html)
 
 ## 政策法规 · 国务院最新政策
+- [中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见](https://www.gov.cn/202612/content_7087837.htm)
 - [中共中央印发《中国共产党地方委员会工作条例》](https://www.gov.cn/202611/content_7086080.htm)
 - [中医药传统知识保护条例](https://www.gov.cn/zhengce/content/202611/content_7085591.htm)
-- [中共中央发出通知 部署党的二十一大代表选举工作](https://www.gov.cn/202611/content_7085529.htm)
 
 ## 政策解读 · 产经观察
-- [美股三大指数集体高开，英伟达高开超3%，国际油价走高](http://www.eeo.com.cn/2026/1201/1109709.shtml)
-  北京时间12月1日晚间，美股三大指数集体高开。截至22:45，道琼斯指数涨0.16%，标普500指数涨0.48%，纳斯达克综合指数涨0.42%。芯片股走强，英伟达今日宣布多项AI领域合作，公布多项研究…
+- [券商人才队伍需适配自身业务特色](http://www.eeo.com.cn/2026/1203/1111049.shtml)
+  ■周尚伃证券行业打造一流投行，离不开与之匹配的人才队伍。近年来，头部券商做优做强，中小券商走特色化、差异化发展之路，整体来看，不同券商在战略定位、客户结构、业务重心与能力边界上早已各有侧重，但人才选拔…
 
 ## 能源行业 · 天然气与油气
 - [International Gas Union Calls for Clarity on the Role of Market Instruments for …](https://www.naturalgasworld.com/international-gas-union-calls-for-clarity-on-the-role-of-market-instruments-for-renewable-gases-119117)
@@ -27,29 +27,29 @@
 - 抓取失败：HTTPError: HTTP Error 429: Too Many Requests
 
 ## 能源行业 · 储能技术
-- [RE+ 2026 takeaways: Industry resilience, community buy-in, and growth of non-lit…](https://www.energy-storage.news/re-2026-takeaways-industry-resilience-community-buy-in-and-growth-of-non-lithium-bess/)
-  RE+ 2026, North America’s largest renewable energy conference and expo, took place on 16-19 November…
-- [Grenergy, Copenhagen Infrastructure Partners advance GWh-scale solar-plus-storag…](https://www.energy-storage.news/grenergy-copenhagen-infrastructure-partners-advance-gwh-scale-solar-plus-storage-developments-in-latin-america/)
-  CIP has closed financing on a gigawatt-hour-scale solar-plus-storage project in Mexico, while Grener…
+- [OCI Energy: US policy uncertainty ‘equally painful’ as interconnection delays](https://www.energy-storage.news/oci-energy-us-policy-uncertainty-equally-painful-as-interconnection-delays/)
+  Regulatory uncertainty from federal measures is proving just as damaging to the US solar and storage…
+- [US permitting reform bill BAAJA passes House, awaits Trump’s sign-off](https://www.energy-storage.news/us-permitting-reform-bill-baaja-passes-house-awaits-trumps-sign-off/)
+  The Bipartisan American Affordability and Jobs Act of 2026 (BAAJA) permitting-reform legislation has…
 
 ## 科技创新 · 创投动态
-- [科氪 | 科技“领”听自由，华为举办2026音频创新技术沟通会](https://36kr.com/p/4093776689545991?f=rss)
-  11月30日，华为音频在广州1963艺术中心，举办了创新技术沟通会。以“科技‘领’听自由”为主题，围绕影音娱乐、AI生产力、听力健康三大场景，揭秘背后的技术体系。以涵盖“芯、传、声、算”的悦彰音质，融…
-- [币安的 AI 会劝人少交易吗？我们在曼谷问了何一](https://36kr.com/p/4093116375368201?f=rss)
-  11月28日，在曼谷的一场媒体群访中，36氪问了币安联合创始人、联席CEO何一一个问题：假如对一个用户最有利的选择是少交易，甚至不交易，币安的AI会给出这样的建议吗？如果这意味着平台要少收手续费，公司…
-- [对话《星布谷地》丨最有活人感的生活模拟游戏要来了？](https://36kr.com/p/4093515614880514?f=rss)
-  文丨果脯 今早，米哈游新作《星布谷地》正式开启预下载。同步放出的，还有产品团队长达30分钟的幕后纪录片。 《星布谷地》纪录片 不得不说，作为继「原崩绝」后的新作，《星布谷地》的气质实在特别——它没有选…
+- [华硕电脑游戏本产品总监陈炼煜：智能体电脑“五维”算力品质助力OPC高效创新 | 36氪 2026WISE商业之王大会](https://36kr.com/p/4095000813502977?f=rss)
+  AI 把工具的门槛压到史上最低之后，真正卡住一个人的，变成了另一件事：从「想到」到「收到」中间那道坎——第一笔钱、第一个回头客、第一次有人愿意替你说话。11月27日，WISE2026商业之王大会「了不…
+- [FDE工程师杜海峰：OPC FDE实战篇，如何迈出技术第一步 | 36氪 2026WISE商业之王大会](https://36kr.com/p/4094957528630018?f=rss)
+  AI 把工具的门槛压到史上最低之后，真正卡住一个人的，变成了另一件事：从「想到」到「收到」中间那道坎——第一笔钱、第一个回头客、第一次有人愿意替你说话。11月27日，WISE2026商业之王大会「了不…
+- [00后连续创业者张宇：从个人最优到共同发生 | 36氪 2026WISE商业之王大会](https://36kr.com/p/4094936341512704?f=rss)
+  AI 把工具的门槛压到史上最低之后，真正卡住一个人的，变成了另一件事：从「想到」到「收到」中间那道坎——第一笔钱、第一个回头客、第一次有人愿意替你说话。11月27日，WISE2026商业之王大会「了不…
 
 ## 科技创新 · AI 前沿
-- [让怪兽在游戏中跳“闪身步”，总共分几步？](https://www.qbitai.com/2026/12/514272.html)
-  技术红利正在向建模之外的制作链条扩散。
-- [自动驾驶大模型的六个问题，小米想明白了什么？深入解读小米自驾团队最新技术报告DriveFoundry](https://www.qbitai.com/2026/12/514239.html)
-  车上做决定和车下改模型，可以沿着同一条记录往回查
+- [刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了](https://www.qbitai.com/2026/12/514404.html)
+  万亿参数，2200 Token/s
+- [OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型](https://www.qbitai.com/2026/12/514400.html)
+  OmAI 联汇正以端侧原生多模态基础模型，推动人工智能在真实物理世界的规模化落地
 
 ## 科技创新 · 技术资讯
-- [室内环境富含微塑料和纳米塑料](https://www.solidot.org/story?sid=86045)
-  一个研究团队分析了荷兰 Utrecht 市及周边地区 105 个家庭的灰尘样本，发现室内环境富含微塑料和纳米塑料。负责分析了 208 份灰尘样本的微塑料专家 Barbara Scholz-Böttch…
-- [猛禽能猎杀重达 20 公斤的成年狒狒](https://www.solidot.org/story?sid=86044)
-  科学家长期认为猛禽无法捕捉大型灵长类动物，但灵长类动物学家在撒哈拉沙漠 Ennedi 高原发现的证据显示，猛禽能猎杀体重超过 20 公斤的成年狒狒。Ennedi 高原生活着被称为 Papio anub…
+- [玩家在 Steam 上减少原价购买游戏](https://www.solidot.org/story?sid=86058)
+  对 1500 名美国和英国 Steam 玩家的调查显示，逾三分之二玩家会为了省钱在第三方商店购买游戏，近半数人购买原价游戏数量少于去年。不断上涨的成本促使玩家减少在 Steam 平台上的直接消费，56…
+- [全球暖化让当前超强厄尔尼诺事件的发生频率六倍于工业化前](https://www.solidot.org/story?sid=86057)
+  根据发表在《Environmental Research Letters》期刊上的一项研究，全球暖化让当前超强厄尔尼诺事件的发生频率六倍于工业化前，强度也显著加强。研究人员指出，厄尔尼诺现象已存数百万…
 
 > 以上内容自动抓取自公开信息源，仅供参考，具体以官方发布为准。
