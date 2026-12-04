@@ -12,8 +12,10 @@
 - [中医药传统知识保护条例](https://www.gov.cn/zhengce/content/202611/content_7085591.htm)
 
 ## 政策解读 · 产经观察
-- [券商人才队伍需适配自身业务特色](http://www.eeo.com.cn/2026/1203/1111049.shtml)
-  ■周尚伃证券行业打造一流投行，离不开与之匹配的人才队伍。近年来，头部券商做优做强，中小券商走特色化、差异化发展之路，整体来看，不同券商在战略定位、客户结构、业务重心与能力边界上早已各有侧重，但人才选拔…
+- [韩国综合指数高开1.83% 日经225指数涨0.09%](http://www.eeo.com.cn/2026/1204/1112472.shtml)
+  上证报中国证券网讯 12月4日，韩国综合指数高开1.83%，报5619.51点，日经225指数高开0.09%，报61662.66点。
+- [“比炒股还刺激”，动态血糖仪用户的赛博生活 | 控糖时代](http://www.eeo.com.cn/2026/1204/1112471.shtml)
+  戴上动态血糖仪，她10天哭了5次。
 
 ## 能源行业 · 天然气与油气
 - [International Gas Union Calls for Clarity on the Role of Market Instruments for …](https://www.naturalgasworld.com/international-gas-union-calls-for-clarity-on-the-role-of-market-instruments-for-renewable-gases-119117)
@@ -27,29 +29,29 @@
 - 抓取失败：HTTPError: HTTP Error 429: Too Many Requests
 
 ## 能源行业 · 储能技术
-- [OCI Energy: US policy uncertainty ‘equally painful’ as interconnection delays](https://www.energy-storage.news/oci-energy-us-policy-uncertainty-equally-painful-as-interconnection-delays/)
-  Regulatory uncertainty from federal measures is proving just as damaging to the US solar and storage…
-- [US permitting reform bill BAAJA passes House, awaits Trump’s sign-off](https://www.energy-storage.news/us-permitting-reform-bill-baaja-passes-house-awaits-trumps-sign-off/)
-  The Bipartisan American Affordability and Jobs Act of 2026 (BAAJA) permitting-reform legislation has…
+- [US ROUNDUP: Enphase & FranklinWh VPPs, EVO’s domestic content ‘midsize’ BESS and…](https://www.energy-storage.news/us-roundup-enphase-franklinwh-vpps-evos-domestic-content-midsize-bess-and-ormats-us340-million-acquisition/)
+  In this US news roundup, Enphase Energy and Vistra; FranklinWH and MMWEC; EVO Power USA; and Ormat T…
+- [US startup Group14 positions silicon carbon composite anodes for AI data centre …](https://www.energy-storage.news/us-startup-group14-positions-silicon-carbon-composite-anodes-for-ai-data-centre-stationary-bess-applications/)
+  Liam Critchley takes a deep dive into US-based startup Group 14's silicon anode technology, now bein…
 
 ## 科技创新 · 创投动态
-- [华硕电脑游戏本产品总监陈炼煜：智能体电脑“五维”算力品质助力OPC高效创新 | 36氪 2026WISE商业之王大会](https://36kr.com/p/4095000813502977?f=rss)
-  AI 把工具的门槛压到史上最低之后，真正卡住一个人的，变成了另一件事：从「想到」到「收到」中间那道坎——第一笔钱、第一个回头客、第一次有人愿意替你说话。11月27日，WISE2026商业之王大会「了不…
-- [FDE工程师杜海峰：OPC FDE实战篇，如何迈出技术第一步 | 36氪 2026WISE商业之王大会](https://36kr.com/p/4094957528630018?f=rss)
-  AI 把工具的门槛压到史上最低之后，真正卡住一个人的，变成了另一件事：从「想到」到「收到」中间那道坎——第一笔钱、第一个回头客、第一次有人愿意替你说话。11月27日，WISE2026商业之王大会「了不…
-- [00后连续创业者张宇：从个人最优到共同发生 | 36氪 2026WISE商业之王大会](https://36kr.com/p/4094936341512704?f=rss)
-  AI 把工具的门槛压到史上最低之后，真正卡住一个人的，变成了另一件事：从「想到」到「收到」中间那道坎——第一笔钱、第一个回头客、第一次有人愿意替你说话。11月27日，WISE2026商业之王大会「了不…
+- [8点1氪丨12306新增“不要分配静音车厢”功能；iPhone Duo被曝因破裂太多，替换屏幕和零件不够用；比特币创2年来价格新低](https://36kr.com/p/4097141816263681?f=rss)
+  今日热点导览 国内金饰价格反弹，再度逼近1100元关口 胖东来回应自有品牌取消DL标志 星巴克考虑并购，谋求业务版图扩张 特斯拉董事长：SpaceX与特斯拉合并谈判尚未达成协议 TOP 3大新闻 “请…
+- [独家｜字节Seed首次分享大模型技术思考和路线](https://36kr.com/p/4096279477109254?f=rss)
+  文｜邓咏仪 张雨忻 编辑｜张雨忻 今年7月的Seed内部会议上，字节跳动高层明确“不蒸馏”引发关注。但他们怎样做出这个决定，有哪些考虑，并没有太多公开信息。 《智能涌现》了解到，字节跳动Seed管理层…
+- [平台红利见顶，出海DTC品牌如何拿回品牌主权？｜超级会氪厅嘉宾金句](https://36kr.com/p/4096166005146375?f=rss)
+  当平台红利见顶，独立站的价值加速凸显：客单价更高、毛利更厚，更关键的是，用户数据、品牌认知和复购关系第一次沉淀在品牌自己手里。越来越多出海企业意识到，DTC不再只是一条渠道的取舍，而是品牌主权的重新确…
 
 ## 科技创新 · AI 前沿
-- [刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了](https://www.qbitai.com/2026/12/514404.html)
-  万亿参数，2200 Token/s
-- [OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型](https://www.qbitai.com/2026/12/514400.html)
-  OmAI 联汇正以端侧原生多模态基础模型，推动人工智能在真实物理世界的规模化落地
+- [对标200亿美元独角兽Mercor，高阶数据被中国玩家做成了“10倍增长”](https://www.qbitai.com/2026/12/514545.html)
+  AI数据行业的游戏规则变了
+- [魏牌三车齐发！首款纯电旗舰开启预订，混合固液电池5分钟补能260km](https://www.qbitai.com/2026/12/514540.html)
+  魏牌迈向全动力布局
 
 ## 科技创新 · 技术资讯
-- [玩家在 Steam 上减少原价购买游戏](https://www.solidot.org/story?sid=86058)
-  对 1500 名美国和英国 Steam 玩家的调查显示，逾三分之二玩家会为了省钱在第三方商店购买游戏，近半数人购买原价游戏数量少于去年。不断上涨的成本促使玩家减少在 Steam 平台上的直接消费，56…
-- [全球暖化让当前超强厄尔尼诺事件的发生频率六倍于工业化前](https://www.solidot.org/story?sid=86057)
-  根据发表在《Environmental Research Letters》期刊上的一项研究，全球暖化让当前超强厄尔尼诺事件的发生频率六倍于工业化前，强度也显著加强。研究人员指出，厄尔尼诺现象已存数百万…
+- [水熊虫如何在无水条件下存活 30 年](https://www.solidot.org/story?sid=86071)
+  微生物水熊虫以在极端环境下生存的能力著称，它是已知唯一一种能在太空真空环境生存下来的动物。在缺水或极端温度下，水熊虫能进入被称为 tun 的状态——这是一种假死状态，新陈代谢停滞。在这种状态下，水熊虫…
+- [DARPA 测试轨道装配和制造](https://www.solidot.org/story?sid=86070)
+  上周末发射的 Northrop Grumman CRS-25 商业补给任务搭载了 DARPA 资助的一项化学实验，旨在验证在太空中制造材料的可行性。任务名称是 Novel Orbital and Mo…
 
 > 以上内容自动抓取自公开信息源，仅供参考，具体以官方发布为准。
