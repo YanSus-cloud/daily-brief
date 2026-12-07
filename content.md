@@ -12,10 +12,6 @@
 - [中医药传统知识保护条例](https://www.gov.cn/zhengce/content/202611/content_7085591.htm)
 
 ## 政策解读 · 产经观察
-- [外媒：日本央行告知日本政府本月将决定加息](http://www.eeo.com.cn/2026/1206/1115554.shtml)
-  【外媒：日本央行告知日本政府本月将决定加息】据日本共同社6日报道，6日获悉，日本央行已告知政府，将在本月17、18日召开的下一次货币政策会议上，把政策利率从现在的1.25%左右上调至1.5%左右。（中…
-- [优惠1元罚10万元，宝马“铁了心”保售价](http://www.eeo.com.cn/2026/1206/1115457.shtml)
-  以往选购豪华品牌车型，消费者往往要辗转多家4S店砍价、对比优惠。但如今，不少品牌在纯电赛道开始推行“一口价”，终端定价权重回主机厂。宝马多家经销商更是传出消息，新世代车型被要求严禁任何形式的优惠，变相…
 
 ## 能源行业 · 天然气与油气
 - [International Gas Union Calls for Clarity on the Role of Market Instruments for …](https://www.naturalgasworld.com/international-gas-union-calls-for-clarity-on-the-role-of-market-instruments-for-renewable-gases-119117)
@@ -29,29 +25,29 @@
 - 抓取失败：HTTPError: HTTP Error 429: Too Many Requests
 
 ## 能源行业 · 储能技术
-- [Trump signs BAAJA into law: BESS, renewables, oil, and gas industries all claim …](https://www.energy-storage.news/trump-signs-baaja-into-law-bess-renewables-oil-and-gas-industries-all-claim-victory/)
-  US President Donald Trump has signed the Bipartisan American Affordability and Jobs Act of 2026 (BAA…
-- [Tariffs, FEOC and interconnection delays compound for US BESS developers, says O…](https://www.energy-storage.news/tariffs-feoc-and-interconnection-delays-compound-for-us-bess-developers-says-oci-energy-president/)
-  Energy-Storage.news Premium hears from Sabah Bayatli, president of OCI Energy, at RE+ 2026, on inter…
+- [Cyberattack on LG Energy Solution triggers immediate global production halt](https://www.energy-storage.news/cyberattack-on-lg-energy-solution-triggers-immediate-global-production-halt/)
+  LG Energy Solution (LG ES) suspended production activities “at all global manufacturing sites” today…
+- [Energy Vault, NHOA progress NEM-connected large-scale BESS projects in Australia](https://www.energy-storage.news/energy-vault-nhoa-progress-nem-connected-large-scale-bess-projects-in-australia/)
+  Global battery storage system integrators Energy Vault and NHOA Energy have celebrated progress at t…
 
 ## 科技创新 · 创投动态
-- [36氪首发丨前LV高管做智能穿戴饰品品牌，获希扬资本投资](https://36kr.com/p/4099771664581636?f=rss)
-  图源/企业 本文约2100字，建议阅读5分钟 作者丨欧雪 编辑丨袁斯来 硬氪获悉，智能穿戴公司蓝戒科技（品牌Riingvo）近期已完成千万级别天使轮融资，投资方为希扬资本。本轮资金将主要用于产品研发、…
-- [清华系具身智能公司完成数亿元A+轮融资，加速机器人技能走向规模化生产｜硬氪首发](https://36kr.com/p/4097714827166729?f=rss)
-  作者｜黄楠 编辑｜袁斯来 硬氪获悉，具身智能公司「鹿明机器人」近日完成数亿元A+轮融资，本轮由中泰资本、锡洲国际、柯力传感、盛堃投资、雄安未来产业基金等投资方联合投资。资金将主要用于机器人技能生产系统…
-- [昂跑想把LightSpray从精英跑鞋做成规模生意｜最前线](https://36kr.com/p/4099304593163523?f=rss)
-  12月3日，昂跑（On）在上海世博展览馆举办的2026上海体博会上展示了LightSpray技术，并推出两款上海限定配色产品：LightSpray Cloudboom Strike 2和LightSp…
+- [4773 家饺子店背后，藏着一家供应链公司](https://36kr.com/p/4101873354900742?f=rss)
+  12月7日，袁记食品在港交所主板挂牌。 成为2026年港股市场第一家成功上市的餐饮企业。在餐饮板块经历了一年多的资本冷遇之后，这笔IPO本身就被市场视作消费赛道的一次“破冰”。 但翻开招股书，这家公司…
+- [AI接住大众服务：深夜的猫、晚高峰的充电桩和换不掉的私教](https://36kr.com/p/4101869747831810?f=rss)
+  作者｜王晗玉 编辑｜张帆 凌晨一点，家里的猫突然呕吐，你翻遍搜索引擎越查越慌，但附近的诊所早已下班；晚上八点，你在小区车棚扫码充电，插座没有反应，客服电话占线，而明天一早还要骑车上班；花几千块买了六十…
+- [深圳头部机器人关节公司完成数亿元融资，三年营收复合增长率超100%｜硬氪首发](https://36kr.com/p/4085007142038147?f=rss)
+  作者｜黄楠 编辑｜袁斯来 硬氪获悉，机器人关节公司「零差云控」近日完成数亿元C++++轮融资，投资方包括鲁信创投、海汇投资、国元创新、唐兴资本。资金将重点投向核心技术研发，产能扩建及自动化升级，同时推…
 
 ## 科技创新 · AI 前沿
-- [MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness](https://www.qbitai.com/2026/12/515599.html)
-  Agent框架也有苦涩的教训
-- [黄仁勋，硅谷最后的古典CEO，站在二次出局路口](https://www.qbitai.com/2026/12/515585.html)
-  皮衣换成了夹克，没变的是面临的危机。
+- [就在周三！MEET2027就要来了！](https://www.qbitai.com/2026/12/515731.html)
+  抓紧时间，AI圈一年一度绝对不容错过的科技盛宴这周三就要来了！
+- [中国电信的285B大模型正式发布！我们一口气测了7个场景](https://www.qbitai.com/2026/12/515753.html)
+  还有福利可以领取
 
 ## 科技创新 · 技术资讯
-- [比特币币值跌至 4.1 万美元左右](https://www.solidot.org/story?sid=86088)
-  因最近几天与椭圆曲线加密标准相关的传言，基于椭圆曲线等加密技术的加密货币比特币的币值出现了巨幅震荡。虽然没有发生加密货币资产被盗或交易所出现问题，比特币币值跌至了 4.1 万美元左右，24 小时内有 …
-- [天问二号完成首次小行星采样](https://www.solidot.org/story?sid=86087)
-  国家航天局报告，天问二号探测器于 2026 年 12 月 5 日对小行星 2016HO3 实施首次采样，成功获取到小行星样品。当天 07 时 30 分，探测器在距离小行星 30 米高度，通过自主导航与…
+- [FreeCAD 26.3 发布，将每年发布 3 个版本](https://www.solidot.org/story?sid=86096)
+  FreeCAD 宣布采用新的发布方案，每年发布三个版本，版本号基于日历年，所以今年初发布 FreeCAD 1.1 之后下一个版本是 26.3，再下一个版本将是 27.1。FreeCAD 26.3 的新…
+- [腾讯用开放权重模型解决 65 道数学开放问题](https://www.solidot.org/story?sid=86095)
+  腾讯使用其开放权重模型混元 Hy4 解决了 65 道数学开放问题，并公布了相关原始思维链轨迹。腾讯称：“大模型已经开始给出颠覆性的数学成果。截至目前，前沿闭源模型已经攻克了两个千禧年大奖难题，包括 N…
 
 > 以上内容自动抓取自公开信息源，仅供参考，具体以官方发布为准。
