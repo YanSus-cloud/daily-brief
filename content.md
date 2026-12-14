@@ -12,7 +12,10 @@
 - [中医药传统知识保护条例](https://www.gov.cn/zhengce/content/202611/content_7085591.htm)
 
 ## 政策解读 · 产经观察
-- 抓取失败：RemoteDisconnected: Remote end closed connection without response
+- [vivo S70系列正式发布，售价3399元起](http://www.eeo.com.cn/2026/1214/1125495.shtml)
+  本文来源：时代财经 12月14日，vivo正式发布S70系列手机，包括vivo S70标准版和vivo S70旗舰版两款产品，售价分别为3399元起和3999元起，国补后售价分别为2899元起和349…
+- [国家外汇管理局发布关于进一步优化跨境投融资便利化政策有关事宜的通知](http://www.eeo.com.cn/2026/1214/1125485.shtml)
+  本报讯 （记者刘琪）12月14日，国家外汇管理局发布消息，为更好服务实体经济，提升跨境投融资便利化水平，日前，国家外汇管理局发布《国家外汇管理局关于进一步优化跨境投融资便利化政策有关事宜的通知》（汇发…
 
 ## 能源行业 · 天然气与油气
 - [International Gas Union Calls for Clarity on the Role of Market Instruments for …](https://www.naturalgasworld.com/international-gas-union-calls-for-clarity-on-the-role-of-market-instruments-for-renewable-gases-119117)
@@ -26,29 +29,29 @@
 - 抓取失败：HTTPError: HTTP Error 429: Too Many Requests
 
 ## 能源行业 · 储能技术
-- [From MACSE to merchant?: How Italian BESS industry has matured through the ‘cold…](https://www.energy-storage.news/from-macse-to-merchant-how-italian-bess-industry-has-matured-through-the-cold-shower-of-state-backed-auctions/)
-  How has the BESS sector in Italy adapted through the two MACSE auctions last year and last month, an…
-- [New York Power Authority targets 2.8GW of new battery storage in draft strategic…](https://www.energy-storage.news/new-york-power-authority-targets-2-8gw-of-new-battery-storage-in-draft-strategic-plan/)
-  The New York Power Authority (NYPA) has published a draft of its 2027-28 Renewables Strategic Plan f…
+- [US Department of Commerce seeks comments in Section 232 National Security Invest…](https://www.energy-storage.news/us-department-of-commerce-seeks-comments-in-section-232-national-security-investigation-on-battery-imports/)
+  The US Department of Commerce has been conducting a national security investigation into battery imp…
+- [India’s Pai Kane Energy positions semi-solid LFP cells as safer solution for bat…](https://www.energy-storage.news/indias-pai-kane-energy-positions-semi-solid-lfp-cells-as-safer-solution-for-battery-storage-applications/)
+  Speaking to ESN Premium, Kapil Kane, CEO, Pai Kane Energy, explains why semi-solid LFP batteries cou…
 
 ## 科技创新 · 创投动态
-- [雅诗兰黛集团将抗老竞争推进医美前后场景｜最前线](https://36kr.com/p/4110266226705920?f=rss)
-  高端护肤品的科学竞争，正在从单一成分和功效概念，转向更复杂的皮肤生物学机制，以及更接近临床实践的功效验证。 12月12日，在第二十一届中国医师协会皮肤科医师年会（CDA）上，雅诗兰黛集团集中展示了旗下…
-- [《复仇者联盟5》驰援中国电影院｜焦点分析](https://36kr.com/p/4107462033982978?f=rss)
-  文｜王毓婵 编辑｜乔芊 12月10日，“钢铁侠”小罗伯特·唐尼、“美国队长”克里斯·埃文斯、“雷神”克里斯·海姆斯沃斯和漫威影业总裁凯文·费奇都来到了中国上海。 迪士尼供图 他们带来的是《复仇者联盟5…
-- [9点1氪丨苹果推出托管式分期购iPhone机制，逾期未还款手机将受限；OpenAI或于2027年初IPO；B站因电诈问题被约谈](https://36kr.com/p/4108550207473416?f=rss)
-  今日热点导览 Anthropic CEO：黄仁勋、扎克伯格不懂AI Meta宣布推出“大脑感知解码器” 羽绒服抽检充绒量不足，知名户外品牌火柴棍被消协点名 山姆回应闲鱼150元开会员：无法进店不予负责…
+- [科氪 | 全球最小量产全彩光引擎仅 0.15 cm³，雷鸟创新发布第四代彩色光学系统](https://36kr.com/p/4112025691948801?f=rss)
+  12 月 11 日，全球领先的消费级 AR 品牌雷鸟创新举办「雷鸟 iO 系列技术发布会」，正式发布第四代彩色光学系统。全新「萤火光引擎 2.0」将全彩光机体积压缩至 0.15 cm³，成为全球最小量…
+- [抖音餐饮门店评分规则升级，好店不只靠好评](https://36kr.com/p/4111778880292612?f=rss)
+  在本地生活的消费链路里，评分大概是人们做决定前看得最多的那个数字。 贵阳花溪有一家叫湘德源的包子铺，开了二十多年。每天凌晨两点，店里的人就去屠宰场拉回当天的鲜肉，回到店里现绞成馅。早饭和午饭的点，门口…
+- [36氪首发丨AI+细胞外囊泡技术平台「亿航生物」完成B轮融资首关，亳州生命健康产业基金、天图美业领航基金等机构投资](https://36kr.com/p/4111748525409799?f=rss)
+  36氪获悉，AI+细胞外囊泡技术平台「亿航生物」（Carrier Biomed）近日完成B轮融资首关，由亳州生命健康产业基金、天图美业基金、江阴澄源、辽宁培育、安徽国元等产业资本和知名机构共同投资，宸…
 
 ## 科技创新 · AI 前沿
-- [Qwen-SVG离大谱，连声音都能Coding了](https://www.qbitai.com/2026/12/516721.html)
-  纯代码Coding出有声视频
-- [通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027](https://www.qbitai.com/2026/12/516713.html)
-  机器人必须及时应对变化
+- [2026年度AI十大趋势发布｜量子位智库](https://www.qbitai.com/2026/12/516918.html)
+  如何组织智能成为关键命题
+- [经典算力撞上“物理墙”，算力的下一场破局必须回到物理底层丨相干科技金贻荣@MEET2027](https://www.qbitai.com/2026/12/516805.html)
+  量子计算将以“双指数规律”增长
 
 ## 科技创新 · 技术资讯
-- [德州拟建数据中心项目大部分未找到客户](https://www.solidot.org/story?sid=86153)
-  德州电网运营商 The Electric Reliability Council of Texa 表示，拟建数据中心项目大部分未找到客户，引发了 AI 热中数据中心项目财务可行性上的质疑。在申请电力供…
-- [OpenWrt 项目缩短稳定版本的支持时间](https://www.solidot.org/story?sid=86152)
-  OpenWrt 项目以人手资源有限宣布缩短稳定版本的支持时间。如果有企业依赖于 OpenWrt 的旧版本，不妨投入资金资助 LTS 版本。以前 OpenWrt 项目稳定版本释出之后会提供一年支持，在新…
+- [印度要求消息应用新账户绑定手机卡](https://www.solidot.org/story?sid=86162)
+  印度宣布从 2027 年 1 月 1 日起 WhatsApp 等消息应用在新用户注册时必须绑定手机 SIM 卡。印度政府原计划现有用户也需要强制绑定手机卡，但在遭到强烈反对之后暂时放弃了这一要求。印度…
+- [比特币的知名投资者纷纷退出](https://www.solidot.org/story?sid=86161)
+  在经历 14 个月的熊市之后，比特币的知名投资者选择了退出。他们决定退出的理由并不相同。《富爸爸穷爸爸(Rich Dad Poor Dad)》作者 Robert Kiyosaki 是在目睹 AI 技术…
 
 > 以上内容自动抓取自公开信息源，仅供参考，具体以官方发布为准。
