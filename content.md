@@ -1,21 +1,21 @@
 # 每日咨询 · 自动抓取
 
 ## 政策法规 · 国家能源局文件
+- [国家能源局关于修订印发《国家能源局研发创新平台管理办法》的通知](https://www.nea.gov.cn/20261215/5a40e603227b4b2287f7ce865de87d04/c.html)
+- [关于披露中国能源传媒集团有限公司2025年度工资总额信息的通知](https://www.nea.gov.cn/20261215/3f94fbe757f54a2f8bc02b6573568d42/c.html)
 - [国家能源局综合司关于向社会公开征求《分布式电源接入电网运行控制规范》等128项行业标准废止意见的公告](https://www.nea.gov.cn/20261211/f81022857be1425281f4e49bfb286d86/c.html)
 - [国家能源局综合司关于向社会公开征求《新型储能项目管理规范》意见的公告](https://www.nea.gov.cn/20261211/4238af637ed34e2d97665acd6ffee027/c.html)
-- [国家能源局关于修订印发《承装（修、试）电力设施许可证注销管理办法》的通知](http://www.nea.gov.cn/20261209/d059a729d22d44f9abcdfa98100fdd0b/c.html)
-- [国家能源局综合司关于向社会公开征求《出租出借承装（修、试）电力设施许可证等违法行为认定查处规范（征求意见稿）》意见的公告](https://www.nea.gov.cn/20261209/0d6f657108a743c9be3c43c8d34bd9c2/c.html)
 
 ## 政策法规 · 国务院最新政策
+- [国务院关于《国家重要江河（太湖）流域防洪规划》的批复](https://www.gov.cn/zhengce/content/202612/content_7089018.htm)
+- [生产安全事故隐患排查治理条例](https://www.gov.cn/zhengce/content/202612/content_7088989.htm)
 - [中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见](https://www.gov.cn/202612/content_7087837.htm)
-- [中共中央印发《中国共产党地方委员会工作条例》](https://www.gov.cn/202611/content_7086080.htm)
-- [中医药传统知识保护条例](https://www.gov.cn/zhengce/content/202611/content_7085591.htm)
 
 ## 政策解读 · 产经观察
-- [vivo S70系列正式发布，售价3399元起](http://www.eeo.com.cn/2026/1214/1125495.shtml)
-  本文来源：时代财经 12月14日，vivo正式发布S70系列手机，包括vivo S70标准版和vivo S70旗舰版两款产品，售价分别为3399元起和3999元起，国补后售价分别为2899元起和349…
-- [国家外汇管理局发布关于进一步优化跨境投融资便利化政策有关事宜的通知](http://www.eeo.com.cn/2026/1214/1125485.shtml)
-  本报讯 （记者刘琪）12月14日，国家外汇管理局发布消息，为更好服务实体经济，提升跨境投融资便利化水平，日前，国家外汇管理局发布《国家外汇管理局关于进一步优化跨境投融资便利化政策有关事宜的通知》（汇发…
+- [一线城市房价同比转涨](http://www.eeo.com.cn/2026/1216/1127055.shtml)
+  12月15日，国家统计局发布数据显示，2026年11月份，70个大中城市中，一线城市商品住宅销售价格环比涨跌互现，同比由降转涨；二三线城市商品住宅销售价格环比降幅与10月份相同，同比降幅继续收窄。58…
+- [金融服务实体经济要提升适配性](http://www.eeo.com.cn/2026/1216/1127054.shtml)
+  ■刘琪近日，中国人民银行党委召开会议传达学习贯彻中央经济工作会议精神，研究部署贯彻落实举措。会议要求“深化金融供给侧结构性改革，提升金融服务实体经济的适配性”，并明确提出，发挥结构性货币政策工具引导激…
 
 ## 能源行业 · 天然气与油气
 - [International Gas Union Calls for Clarity on the Role of Market Instruments for …](https://www.naturalgasworld.com/international-gas-union-calls-for-clarity-on-the-role-of-market-instruments-for-renewable-gases-119117)
@@ -29,29 +29,29 @@
 - 抓取失败：HTTPError: HTTP Error 429: Too Many Requests
 
 ## 能源行业 · 储能技术
-- [US Department of Commerce seeks comments in Section 232 National Security Invest…](https://www.energy-storage.news/us-department-of-commerce-seeks-comments-in-section-232-national-security-investigation-on-battery-imports/)
-  The US Department of Commerce has been conducting a national security investigation into battery imp…
-- [India’s Pai Kane Energy positions semi-solid LFP cells as safer solution for bat…](https://www.energy-storage.news/indias-pai-kane-energy-positions-semi-solid-lfp-cells-as-safer-solution-for-battery-storage-applications/)
-  Speaking to ESN Premium, Kapil Kane, CEO, Pai Kane Energy, explains why semi-solid LFP batteries cou…
+- [Aypa Power receives County approval for 9.2GWh California BESS project](https://www.energy-storage.news/aypa-power-receives-county-approval-for-9-2gwh-california-bess-project/)
+  Developer-operator Aypa Power has received approval for its 1,150MW/9,200MWh Euismod Energy Storage …
+- [Stem Inc doubles down on software strategy despite going concern doubts](https://www.energy-storage.news/stem-inc-doubles-down-on-software-strategy-despite-going-concern-doubts/)
+  Speaking with ESN Premium, Matt Tappin, president of Stem Inc.'s software division, outlined the com…
 
 ## 科技创新 · 创投动态
-- [科氪 | 全球最小量产全彩光引擎仅 0.15 cm³，雷鸟创新发布第四代彩色光学系统](https://36kr.com/p/4112025691948801?f=rss)
-  12 月 11 日，全球领先的消费级 AR 品牌雷鸟创新举办「雷鸟 iO 系列技术发布会」，正式发布第四代彩色光学系统。全新「萤火光引擎 2.0」将全彩光机体积压缩至 0.15 cm³，成为全球最小量…
-- [抖音餐饮门店评分规则升级，好店不只靠好评](https://36kr.com/p/4111778880292612?f=rss)
-  在本地生活的消费链路里，评分大概是人们做决定前看得最多的那个数字。 贵阳花溪有一家叫湘德源的包子铺，开了二十多年。每天凌晨两点，店里的人就去屠宰场拉回当天的鲜肉，回到店里现绞成馅。早饭和午饭的点，门口…
-- [36氪首发丨AI+细胞外囊泡技术平台「亿航生物」完成B轮融资首关，亳州生命健康产业基金、天图美业领航基金等机构投资](https://36kr.com/p/4111748525409799?f=rss)
-  36氪获悉，AI+细胞外囊泡技术平台「亿航生物」（Carrier Biomed）近日完成B轮融资首关，由亳州生命健康产业基金、天图美业基金、江阴澄源、辽宁培育、安徽国元等产业资本和知名机构共同投资，宸…
+- [对话开源社区魔搭：不止做中国的Hugging Face](https://36kr.com/p/4113532254570243?f=rss)
+  12月12日，2026魔搭开发者大会在上海徐汇西岸艺术中心举办。来自全球30多个国家的6000+开发者报名，Qwen、MiniMax、Google、AMD、Intel、ComfyUI等模型厂商和科技公…
+- [腾讯IEG国内发行线再调整：AI转型背后，得靠游戏扛起增长](https://36kr.com/p/4113309167879683?f=rss)
+  文丨二几 12月15日，IEG（腾讯互娱）发文，公布国内发行线组织架构调整和干部任免。 组织架构方面，原V3产品部更名为A3，负责射击、主机等高潜战场的产品战略合作、产品研发和发行运营；V6产品部从原…
+- [AI原生公司长啥样？他们造了个Agent，也造了一种新公司](https://36kr.com/p/4113273202165510?f=rss)
+  &nbsp; 5周内，他们如何做出了一个新的Agent产品，并完成了组织改造？ &nbsp; 撰文&nbsp;|&nbsp;刘思洁 张薇 编辑&nbsp;|&nbsp;张薇 封面来源&nbsp;|&n…
 
 ## 科技创新 · AI 前沿
-- [2026年度AI十大趋势发布｜量子位智库](https://www.qbitai.com/2026/12/516918.html)
-  如何组织智能成为关键命题
-- [经典算力撞上“物理墙”，算力的下一场破局必须回到物理底层丨相干科技金贻荣@MEET2027](https://www.qbitai.com/2026/12/516805.html)
-  量子计算将以“双指数规律”增长
+- [国产AI用代码重建了整个卢浮宫，居然还是个Flash模型！](https://www.qbitai.com/2026/12/517454.html)
+  商汤SenseNova 6.9 Flash
+- [物理AI撞墙？群核用机器狗+3D高斯爆改数据流水线，硅谷巨头排队上车](https://www.qbitai.com/2026/12/517395.html)
+  世界模型不必二选一，群核开始批量生产机器人训练教材。
 
 ## 科技创新 · 技术资讯
-- [印度要求消息应用新账户绑定手机卡](https://www.solidot.org/story?sid=86162)
-  印度宣布从 2027 年 1 月 1 日起 WhatsApp 等消息应用在新用户注册时必须绑定手机 SIM 卡。印度政府原计划现有用户也需要强制绑定手机卡，但在遭到强烈反对之后暂时放弃了这一要求。印度…
-- [比特币的知名投资者纷纷退出](https://www.solidot.org/story?sid=86161)
-  在经历 14 个月的熊市之后，比特币的知名投资者选择了退出。他们决定退出的理由并不相同。《富爸爸穷爸爸(Rich Dad Poor Dad)》作者 Robert Kiyosaki 是在目睹 AI 技术…
+- [死亡星系周围仍然有大量气体](https://www.solidot.org/story?sid=86177)
+  天文学家在目前已知最早停止形成恒星的星系周围，发现了大量可用来形成新恒星的气体。这个名为 RUBIES-UDS-QG-z7 的星系，在宇宙诞生仅约 7 亿年时，就已造出大量恒星，迅速成长为一个大质量星…
+- [超强厄尔尼诺对中国 2027 年的气候意味着什么](https://www.solidot.org/story?sid=86176)
+  正在发生的超强厄尔尼诺事件对中国 2027 年的气候意味着什么？厄尔尼诺发生时，赤道中东太平洋海表温度异常升高，海洋向大气释放更多热量，会对全球变暖起到“火上浇油”的作用。厄尔尼诺释放热量需要一定时间…
 
 > 以上内容自动抓取自公开信息源，仅供参考，具体以官方发布为准。
