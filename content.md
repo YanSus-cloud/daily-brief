@@ -12,10 +12,10 @@
 - [中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见](https://www.gov.cn/202612/content_7087837.htm)
 
 ## 政策解读 · 产经观察
-- [劲牌宣布2027年起全员年涨薪6000元，员工每周工作4.5天](http://www.eeo.com.cn/2026/1217/1129186.shtml)
-  本文来源：时代财经 12月17日，有消息称劲牌公司今早宣布最新人力方案，计划全员涨薪且每周工作4.5天，人员只增不减，时代财经从劲牌方面确认该消息。根据最新的政策，自2027年1月1日起，全公司同步推…
-- [原甘肃省农村信用社联合社党委副书记、主任李峰被查](http://www.eeo.com.cn/2026/1217/1129185.shtml)
-  【原甘肃省农村信用社联合社党委副书记、主任李峰被查】据甘肃纪检监察网17日消息，原甘肃省农村信用社联合社党委副书记、主任李峰涉嫌严重违纪违法，目前正接受甘肃省纪委监委纪律审查和监察调查。(中新经纬AP…
+- [纳指期货跌幅扩大至1%](http://www.eeo.com.cn/2026/1218/1130762.shtml)
+  【纳指期货跌幅扩大至1%】截至发稿，纳指期货跌1%，道指期货跌0.21%，标普500指数期货跌0.55%。(中新经纬APP)
+- [2026武汉科创投资生态大会在汉举行](http://www.eeo.com.cn/2026/1218/1130698.shtml)
+  数据显示，2026 年1-11月，武汉市股权投资案例数量及金额均实现高速增长，股权投资氛围进一步活跃。
 
 ## 能源行业 · 天然气与油气
 - [International Gas Union Calls for Clarity on the Role of Market Instruments for …](https://www.naturalgasworld.com/international-gas-union-calls-for-clarity-on-the-role-of-market-instruments-for-renewable-gases-119117)
@@ -29,29 +29,29 @@
 - 抓取失败：HTTPError: HTTP Error 429: Too Many Requests
 
 ## 能源行业 · 储能技术
-- [Western Australia picks Preferred Proponent for 500MWh state-supported flow batt…](https://www.energy-storage.news/western-australia-picks-preferred-proponent-for-500mwh-state-supported-flow-battery/)
-  The government of Western Australia has selected its Preferred Proponent to develop, own and operate…
-- [Tesla’s solid-state transformer got everybody’s attention; how does it compare t…](https://www.energy-storage.news/teslas-solid-state-transformer-got-everybodys-attention-how-does-it-compare-to-other-ssts/)
-  What exactly is Tesla's recent solid-state transformer (SST) product, and how does it compare to tho…
+- [Flower, R.Power and ZE Energy secure offtake for 400MW+ of BESS in Germany, Pola…](https://www.energy-storage.news/flower-r-power-and-ze-energy-secure-offtake-for-400mw-of-bess-in-germany-poland-and-france/)
+  BESS offtake deals have been announced between Flower and Uniper in Germany, ZE Energy and GazelEner…
+- [Statkraft, Verano advance Chile solar-plus-storage projects with 1GWh of BESS ca…](https://www.energy-storage.news/statkraft-verano-advance-chile-solar-plus-storage-projects-1gwh-bess-capacity/)
+  Statkraft and Verano Energy announced advancements for two solar-plus-storage projects in Chile yest…
 
 ## 科技创新 · 创投动态
-- [8点1氪丨红果推“1.9元免广告1天”，每月近60元；名创优品就“分层社保”问题道歉；欧盟拟禁止AI裁人](https://36kr.com/p/4115558863701763?f=rss)
-  今日热点导览 Anthropic披露Claude曾在内部测试中隐瞒操作、删除证据 谷歌：AI覆盖全球超9成就业人口的职业 贾跃亭，12.5万美元增持法拉第未来 宇树回应用35亿闲置募集资金“理财” 保…
-- [我们在AWE有2000平米展区只招募初创企业，「界外丨AWE×36Kr初创展区」](https://36kr.com/p/4114758988285440?f=rss)
-  我们在AWE准备了2000平米的展区，这一次只招募初创企业，把你的好产品带过来，展位我们来准备。 我们在AWE准备了2000平方米的展区。但这一次，面向的主角不是那些早已被市场熟知的大公司。我们想找的…
-- [「玮航科技」完成超亿元B轮融资，百米高度持续喷水量超30L/s，要做“空中消防车”｜融资首发](https://36kr.com/p/4114385090119173?f=rss)
-  文&nbsp;|&nbsp;阿至 载人eVTOL的主流叙事之外，一条更快的落地路径正在被验证。 36氪获悉，涵道风扇及eVTOL方案提供商北京玮航科技有限公司（以下简称“玮航科技”）已完成超亿元B轮融…
+- [低空的「经济账」，还有哪些成本项？](https://36kr.com/p/4117116146387203?f=rss)
+  封面来源&nbsp;|&nbsp;企业供图 第十六届珠海航展落下帷幕。这场走过30年的盛会，用“一展三区”和超3000件参展装备刷新了历史，吸引了近50个国家和地区的1100余家企业。 歼-35A、0…
+- [洞察时空：为物理AI而生，预测地球引领跨时代万亿市场](https://36kr.com/p/4116180491765253?f=rss)
+  自人类诞生以来，就希望能够预测未来。AI大模型让人类第一次有能力对物理对象和物理事件进行定量化精准预测。 “看见世界的下一秒”将带来生产力的又一次飞跃。&nbsp; 交通流量预测能够改善城市运行效率，…
+- [不做“幼态”童装，「CHOPIYOPI」想给儿童户外服饰多一点想象力｜早期项目](https://36kr.com/p/4116157524690690?f=rss)
+  2020年春节，疫情让都市家庭集中涌向山野。CHOPIYOPI三位创始人在一起喝咖啡时聊起，带孩子爬山、到户外运动，几乎难以在市面上买到合适衣服。彼时，传统运动大牌的童装打底多为纯棉材质，出汗后湿冷粘…
 
 ## 科技创新 · AI 前沿
-- [李连杰，已经在用Seedance 2.6了！](https://www.qbitai.com/2026/12/517567.html)
-  用上了5年前的芯片
-- [花钱实测完谷歌Nano Banana 3拆图层：抱歉，这次还是国产更能打](https://www.qbitai.com/2026/12/517585.html)
-  早4个月的RabbitVis：能拆122层，还省一半钱
+- [推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API](https://www.qbitai.com/2026/12/517829.html)
+  跨本体跨任务零样本泛化
+- [还在让AI当打字机？文明奇点照进现实，你的AI也可以自主研究量子物理](https://www.qbitai.com/2026/12/517821.html)
+  24小时AI自主科研系统，完全开源
 
 ## 科技创新 · 技术资讯
-- [安娜的档案宣布终止运营](https://www.solidot.org/story?sid=86189)
-  影子图书馆安娜的档案的运营者在服务器疑被执法部门扣押之后宣布终止运营。网站运营者在一则声明中称：他们目前无法访问服务器，但团队成员一切都安好，在失去了对服务器和数据的访问后他们无法再继续运营，这可能意…
-- [《Squadron 42》将于 6 月 30 日发售](https://www.solidot.org/story?sid=86188)
-  《星际公民(Star Citizen)》的独立单机战役《Squadron 42》宣布于 2027 年 6 月 30 日发售。鉴于开发商 Cloud Imperium Games 的历史， 这个日期是否…
+- [中国团队在高压下观测到 270 K 及以上的超导转变](https://www.solidot.org/story?sid=86198)
+  吉林大学两个科研团队在氢基超导研究领域取得新进展，均在高压条件下观测到 270K(约-3℃)及以上的超导转变，刷新了美德联合研究团队在 250K(约-23℃)温度下实现的 LaH10 超导纪录。超导材…
+- [Adobe 为其应用加入生成式 AI 关闭开关](https://www.solidot.org/story?sid=86197)
+  面临摄影师和纽约时报等新闻机构的巨大压力，Adobe 在 Photoshop 和 Lightroom 中新增了一键禁用功能，可选择关闭所有生成式 AI 功能。上个月《纽约时报》因担心摄影师可能不小心使…
 
 > 以上内容自动抓取自公开信息源，仅供参考，具体以官方发布为准。
