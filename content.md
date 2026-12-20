@@ -12,10 +12,10 @@
 - [中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见](https://www.gov.cn/202612/content_7087837.htm)
 
 ## 政策解读 · 产经观察
-- [麦角硫因解锁食品场景 原料价格已大幅下探](http://www.eeo.com.cn/2026/1219/1132250.shtml)
-  在麦角硫因获批新食品原料之前，其原料价格已经历多轮下降。经济观察报记者近期调查发现，部分麦角硫因原料报价已进一步下探至每公斤约2000元，较几年前每公斤约20万元的售价下降约99%。
-- [中国大模型“算力大迁徙”，国产芯片能否顺利“接棒”？](http://www.eeo.com.cn/2026/1219/1132188.shtml)
-  把训练迁移到国产算力上，要靠芯片、制造和软件的长期投入，对国产大模型来说，这或许是又一次长征。
+- [特斯拉Cybertruck二手价暴涨21%，反超新车售价5000美元以上，马斯克曾感慨“一个时代的结束”](http://www.eeo.com.cn/2026/1220/1133221.shtml)
+  12月20日，据财闻报道，二手车指数开发商Exponential Markets的数据显示，自特斯拉首席执行官（CEO）埃隆·马斯克上月初宣布逐步削减产量以来，Cybertruck的平均二手车交易价格…
+- [@国务院，中国政府网联合 21 财经开展“我为政府工作报告提建议”活动](http://www.eeo.com.cn/2026/1220/1133220.shtml)
+  即日起，中国政府网（www.gov.cn）联合南方财经全媒体集团旗下 21财经客户端、南方财经网、21经济网开展“@国务院 我为政府工作报告提建议”网民建言征集活动。南方财经将认真汇总整理大家对《政府…
 
 ## 能源行业 · 天然气与油气
 - [International Gas Union Calls for Clarity on the Role of Market Instruments for …](https://www.naturalgasworld.com/international-gas-union-calls-for-clarity-on-the-role-of-market-instruments-for-renewable-gases-119117)
@@ -43,15 +43,15 @@
   文 | 刘凌果 编辑 | 海若镜 “2030年左右，非侵入式脑机接口将成为我们日常生活的一部分。” 11月24日，亚马逊CTO沃纳·沃格尔斯在个人博客《2027年及未来技术趋势预测》写道。无创、安全、…
 
 ## 科技创新 · AI 前沿
-- [创造奇迹！腾势Z量产电车纽北圈速第一](https://www.qbitai.com/2026/12/517984.html)
-  腾势Z Racing赛道版在纽北赛道以量产交付规格完成完整圈速挑战，夺得量产电车纽北圈速第一
-- [刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创](https://www.qbitai.com/2026/12/517972.html)
-  大Bench理论是对的
+- [清华数学系退学转码做3A，他带着1个亿逐梦游戏圈](https://www.qbitai.com/2026/12/518011.html)
+  想成为死前发财的游戏界梵高。
+- [绷，GPT-6.3 Astra学会汽修了，听声就能修。。。](https://www.qbitai.com/2026/12/518009.html)
+  没拍到的东西，也能被AI猜出来了！
 
 ## 科技创新 · 技术资讯
-- [思科 CVSS 10.0 防火墙高危漏洞正被利用](https://www.solidot.org/story?sid=86209)
-  思科披露了其 Secure Firewall Adaptive Security Appliance (ASA)软件和 Cisco Secure Firewall Threat Defense(FTD…
-- [苹果限制账号换区](https://www.solidot.org/story?sid=86208)
-  苹果中国官网发布了“更改 Apple 账户国家或地区”的新规定，将从 2027 年 1 月 21 日起实行。新规增加了 90 天的等待期。苹果称，如果你将国家或地区更改为中国大陆，或从中国大陆更改为其…
+- [中国开始允许大学师生合规访问 Google 等网站](https://www.solidot.org/story?sid=86213)
+  东南大学周五通过官网发布通知称，在上级网络安全和信息化部门的指导下，学校正式面向全校师生开放“国际学术资源访问通道”服务，可访问谷歌学术（Google Scholar）、谷歌邮箱（Gmail）、维基百…
+- [母亲起诉 Google，指控 Gemini 鼓励其女儿离家出走](https://www.solidot.org/story?sid=86212)
+  美国马里兰州一位神经非典型高中生的母亲起诉 Google，指控其 AI 工具 Gemini 鼓励女儿 Kimora Dean 离家出走。诉状称，Kimora 原本学习成绩优异，从不惹麻烦，人际关系健康…
 
 > 以上内容自动抓取自公开信息源，仅供参考，具体以官方发布为准。
